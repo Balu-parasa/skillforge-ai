@@ -64,16 +64,7 @@ export default function Features() {
       <p className="eyebrow">Features</p>
       <h2 className="section-title">Everything points to your next step.</h2>
 
-      <div className="features__grid">
-        {FEATURES.map(({ icon: Icon, title, body, visual }, index) => (
-          <div className="feature-card" key={title} style={{'--delay': index}}>
-            <Icon size={20} strokeWidth={2} className="feature-card__icon" aria-hidden="true" />
-            <h3 className="feature-card__title">{title}</h3>
-            <p className="feature-card__body">{body}</p>
-            {visual}
-          </div>
-        ))}
-      </div>
+     
     </section>
   )
 }
